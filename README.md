@@ -52,7 +52,7 @@ Working across multiple AI models and parallel software projects creates severe 
 - **MySQL:** Proven relational database providing structured, queryable, and durable storage for multi-project decision history.
 - **Bootstrap 5:** Clean, responsive frontend framework ensuring fast operator workflows with zero bloat.
 
-A lean, mature, single-operator-friendly stack designed for high reliability, low maintenance overhead, and white-label adaptability.
+A lean, mature, single-operator-friendly stack designed for high reliability, low maintenance overhead, and multi-project adaptability.
 
 ## Confidentiality Notice & B2B Licensing
 
